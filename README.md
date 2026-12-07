@@ -1,28 +1,27 @@
 # Team Availability Tracker
 
-A simple web app to track team members' availability status.
+A simple Flask web app to track who is Available / Unavailable in a team.
 
 ## Features
-- View all team members with their role and availability status
-- Toggle availability with a single click
-- Available members show in green cards, unavailable members show in grey cards
-- Live count of available members at the top
-- Updates only after server confirmation, reverts on failure
-- Mobile responsive design
-
-## API Endpoints
-- GET /members - Get all team members
-- PATCH /members/<id> - Update availability status of a member
+- Shows 6 team members with role and status
+- Click button to toggle Available / Unavailable
+- Live count shows X / 6 Available
+- Responsive design - works on desktop and mobile
 
 ## Setup
-pip install -r requirements.txt
+1. Clone the repo:
+   git clone https://github.com/PoojaSriMK/Team-Availability-Tracker.git
+2. Install dependencies:
+   pip install -r requirements.txt
 
 ## Run
-python app.py
+   python app.py
+Then open http://127.0.0.1:5000 in browser
 
-Open in browser: http://127.0.0.1:5000
+## Screenshots
 
-## Tech Stack
-- Python Flask
-- SQLite
-- HTML, CSS, JavaScript
+### Desktop
+![Desktop](desktop.png.png)
+
+### Mobile
+![Mobile](mobile.png.jpeg)
